@@ -21,10 +21,15 @@
 </div>
 
 ---
+<div align="center">
+
+<img src="welcome.png" alt="CampusCart welcome page" width="100%" />
 
 # 🛒 CampusCart
 
 **A college marketplace with AI-based recommendations and a chatbot**
+
+🔗 **[Live demo](https://campuscart-ai-woab.onrender.com)** (the first visit may take about a minute to load)
 
 </div>
 
@@ -34,6 +39,8 @@ Students buy and sell notes, books, question papers and stationery within their 
 
 **CampusCart | AI-Powered Campus Marketplace**
 *Python, Django, scikit-learn, Google Gemini API*
+
+🔗 **Live demo:** https://campuscart-ai-woab.onrender.com
 
 - Developed a marketplace for students to buy and sell academic resources, with listings, cart, orders and reviews.
 - Implemented content-based recommendations using TF-IDF and cosine similarity on students' views, cart adds and purchases.
@@ -144,4 +151,3 @@ static/        CSS, JavaScript, images
 **Buyer:** browse → add to cart → check out → meet the seller → pay → mark completed → review
 
 **Seller:** add product → receive order → confirm place and time → meet the buyer → receive payment
-</div>
