@@ -21,9 +21,6 @@
 </div>
 
 ---
-<div align="center">
-
-<img src="welcome.png" alt="CampusCart welcome page" width="100%" />
 
 # 🛒 CampusCart
 
